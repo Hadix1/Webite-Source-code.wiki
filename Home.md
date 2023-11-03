@@ -1,0 +1,3 @@
+Welcome to the Webite-Source-code wiki!
+hello this is the wiki if the cool little project... there s nothing really here yet because I'm just starting up...
+(there is content coming)
